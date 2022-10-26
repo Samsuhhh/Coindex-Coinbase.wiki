@@ -13,6 +13,7 @@
 ##
 
 #Stretch goals
-
+| Features       | Create |  Read  | Update | Delete |
+|----------------|--------|--------|--------|--------|
 | Search         | ✅     | ✅    | ❌     | ❌     |
 
