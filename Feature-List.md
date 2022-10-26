@@ -3,8 +3,8 @@
 | Debit Card     | ✅     | ✅    | ✅     | ✅     |
 | Transactions   | ✅     | ✅    | ❌     | ✅     |
 | Wallet         | ✅     | ✅    | ❌     | ✅     |
-| Dashboard      | ✅     | ✅    | ✅     | ❌     |
 | Users          | ✅     | ✅    | ❌     | ❌     |
+| Dashboard      | ✅     | ✅    | ✅     | ❌     |
 | Explore        | ❌     | ✅    | ❌     | ❌     |
 
 
