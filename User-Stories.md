@@ -1,28 +1,21 @@
-# Portfolios
+# Debit Cards
 ### Create:
-As a Coindex user, I want to be able to manage my cryptocurrency assets using different portfolios that serve specific purposes. For instance, I want to keep my safe investments apart from my risky investments, but also have the ability to share same-token balances between the two.
+In order to buy crypto currency on Coindex, I expect to be able to add a debit/credit card to keep on file. Sometimes I want to change which card I want to use, so I would also like to change the card information when needed.
 
 ### Acceptance Criteria:
-- A logged in user can create a portfolio while giving it a name and short description upon creation.
-- The registered user deposit cryptocurrency into the wallets in each of the portfolios, only dependent on the overall balance of the account.
+- Registered users will have a user friendly experience when adding and saving their debit/credit cards.
+- This information will be securely saved in the database and only the last four digits will ever appear on the frontend for security purposes.
 
-### Read:
-Whenever I get sad, I often check my crypto balances to put a smile on my face. I want the ability to see any of my portfolio balances and my overall account value as well.
+## Read:
+- Registered user profiles will have a tab to view their saved banking information. 
 
-### Acceptance Criteria:
-- The logged in user can easily navigate between portfolios and see the total value of each portfolio.
-- In an accessible location, the user can see the overall value of the account (the summation of all portfolios and base wallets attached to the account).
+## Update:
+- Registered users will be able to easily update their card information. However, new card additions will take 24 hours to be accessible for both purchasing and selling assets.
 
-### Update: 
-I have a very hard time committing to names for anything. For example, I named my fish "Pet" while I tried to think of a name for him. I got him a year ago and he is still called Pet because he believes that is his name. I want the ability to change the name and attached description for any of my portfolios.
+## Delete:
+I'm not always comfortable keeping my card information on any of my online accounts for extended periods of time. I would like to remove the card information from my account anytime I want. 
 
-### Acceptance Criteria:
-- The user will be able to update the name and description of their portfolios.
-
-### Delete:
-When I have either given up or want to liquidate my portfolio, I want to be able to delete it.
-- The authorized user can empty out a portfolio and delete its history from the account.
-
+- The authorized user will be able to securely remove any cards from their account. 
 
 # Transactions
 ### Create:
@@ -46,7 +39,7 @@ The main reason I am on the site is because I want to buy and sell cryptocurrenc
 - A registered user can make transactions by either buying or selling cryptocurrency. (Delete function would be to sell).
 
 
-#Wallets
+# Wallets
 
 ### Create:
 I need a place to store my cryptocurrency whether if I just bought them, or if I am ready to sell them. 
@@ -60,8 +53,45 @@ How much of X crypto do I have?
 - The registered user will have the ability to see the balance of each token they own, in each of their wallets.
 
 ## Update: 
-- Buy and Sell crypto from the wallets/ transfer (stretch goal)
+- Buy and Sell crypto from the wallets/ transferring funds to other wallet addresses (stretch goal)
 
 ## Delete: 
 - Selling the entire balance of a wallet will trigger a deletion confirmation of the token wallet that was just depleted.
 
+# Users
+I want to sign up for Coindex!!
+
+## Create: 
+- Unregistered users will be able to sign up and add general information to their account.
+
+## Read:
+- Upon signing up, users will be able to access their user profiles displaying the general information they provided upon sign up.
+- Wallet balances and account values will be displayed on the dashboard.
+
+## Update: 
+- Editing user information in the User Profiles section (stretch)
+
+## Delete: 
+- Deleting an account (stretch goal)
+
+# Dashboard:
+I want a good UI where I can easily see the general account information such as wallet balances and overall account balances.
+
+### Acceptance Criteria:
+- Dashboard will be a read only component on the 'home' page after a user has logged in.
+- Dashboard will contain user assets and their wallet balances for each asset in a readable list.
+
+# Explore:
+I generally know what assets I own, but I want to have the ability to find more assets and learn more about them. 
+
+### Acceptance Criteria:
+- The explore tab will display all the available crypto currencies to research and their related information such as the name, market cap, and supply. 
+
+
+# Bonus Features:
+
+### User Profile
+### Watchlist
+### Recent Activity
+### Search
+### Portfolios
