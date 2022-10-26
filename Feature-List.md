@@ -10,6 +10,9 @@
 | Recent Activity| ❌     | ✅    | ✅     | ❌     |
 | Watchlist      | ❌     | ✅    | ✅     | ❌     |
 
+##
+
+#Stretch goals
 
 | Search         | ✅     | ✅    | ❌     | ❌     |
 
