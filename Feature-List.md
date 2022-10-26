@@ -4,7 +4,7 @@
 | Transactions   | ✅     | ✅    | ❌     | ✅     |
 | Wallet         | ✅     | ✅    | ❌     | ✅     |
 | Users          | ✅     | ✅    | ❌     | ❌     |
-| Dashboard      | ✅     | ✅    | ✅     | ❌     |
+| Dashboard      | ❌     | ✅    | ❌     | ❌     |
 | Explore        | ❌     | ✅    | ❌     | ❌     |
 
 
