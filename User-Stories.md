@@ -10,7 +10,8 @@ In order to buy crypto currency on Coindex, I expect to be able to add a debit/c
 - Registered user profiles will have a tab to view their saved banking information. 
 
 ## Update:
-- Registered users will be able to easily update their card information. However, new card additions will take 24 hours to be accessible for both purchasing and selling assets.
+- Registered users will be able to easily update their card information. 
+- However, card updates and additions will take 24 hours (5 minutes for testability) to be accessible for both purchasing and selling assets. (stretch)
 
 ## Delete:
 I'm not always comfortable keeping my card information on any of my online accounts for extended periods of time. I would like to remove the card information from my account anytime I want. 
