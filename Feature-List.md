@@ -57,7 +57,7 @@
 
 ## 
 
-## Stretch Goals
+# Stretch Goals
 
 ### User Profiles
 - Allow user to update and edit user information.
