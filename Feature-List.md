@@ -1,19 +1,19 @@
-| Features       | Create |  Read  | Update | Delete |
+| Core Features  | Create |  Read  | Update | Delete |
 |----------------|--------|--------|--------|--------|
-| Portfolios     | ✅     | ✅    | ✅     | ✅     |
 | Debit Card     | ✅     | ✅    | ✅     | ✅     |
-| User Profile   | ❌     | ✅    | ✅     | ❌     |
 | Transactions   | ✅     | ✅    | ❌     | ✅     |
 | Wallet         | ✅     | ✅    | ❌     | ✅     |
-| Users          | ✅     | ✅    | ❌     | ❌     |
 | Dashboard      | ✅     | ✅    | ✅     | ❌     |
-| Recent Activity| ❌     | ✅    | ✅     | ❌     |
-| Watchlist      | ❌     | ✅    | ✅     | ❌     |
+| Users          | ✅     | ✅    | ❌     | ❌     |
+| Explore        | ❌     | ✅    | ❌     | ❌     |
 
-##
 
-##Stretch goals
-| Features       | Create |  Read  | Update | Delete |
+| Bonus Features | Create |  Read  | Update | Delete |
 |----------------|--------|--------|--------|--------|
+| User Profile   | ❌     | ✅    | ✅     | ❌     |
+| Watchlist      | ❌     | ✅    | ✅     | ❌     |
+| Recent Activity| ❌     | ✅    | ✅     | ❌     |
 | Search         | ✅     | ✅    | ❌     | ❌     |
+| Portfolios     | ✅     | ✅    | ✅     | ✅     |
+
 
