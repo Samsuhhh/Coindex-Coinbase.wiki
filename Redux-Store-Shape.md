@@ -1,47 +1,36 @@
 **_TENTATIVE_  'Coindex-ss' (Coinbase clone) Store shape:**
 
 ```js
+
 store = {
     session: {
         user: {
             userData,
-            wallets: [wallet.assetType?]: {walletData},
-            transactions: {transactionData}
-        }
-    },
-
-    assets: {
-        allAssets: {
-            [assetId]: {
-                assetData
+            wallets: {
+                [wallet.asset_type]: walletData, (note: each wallet will have their respective data)
+            },
+            card: {allCurrentUserCardData}
+        }, 
+        transactions: {
+            [transactionId]: {
+                transactionType: str(buy/sell),
+                amount: int(transactionAmount),
+                cashValue: int(cashValue),
+                assetType: str(assetName/symbol),
+                wallet: {involved wallet's data},
+                singleCard: { singleCardData (really only singleCard.last_four_digits)}
             }
         },
-        singleAsset: {
-            assetId: int(assetId),
-            symbol: str(assetSymbol),
-            price: int(assetCurrPrice),
-            supply: int(assetSupply),
-            marketCap: int(assetMarketCap)
-        }
     },
 
-    transactions: {
-        [transactionId]: {
-            transactionType: str(buy/sell),
-            amount: int(transactionAmount),
-            cashValue: int(cashValue),
-            assetType: str(assetName/symbol),
-            cardType: str(cardType),
-            userId: current_user.id,
-        }
-    },
-
-    wallets: {
-        [walletId]: {
-            address,
-            user_id,
-            [assetId]: {assetData}
-            cashValue
+    coins: {
+        allCoins: {
+            [coinId]: {
+                coinData
+            }
+        },
+        singleCoin: {
+            coinData(coinId, symbol, price, marketCap )
         }
     }
 }
