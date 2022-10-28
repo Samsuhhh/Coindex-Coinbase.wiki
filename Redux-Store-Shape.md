@@ -1,5 +1,6 @@
 **_TENTATIVE_  'Coindex-ss' (Coinbase clone) Store shape:**
 
+```js
 store = {
     session: {
         user: {
@@ -44,3 +45,4 @@ store = {
         }
     }
 }
+```
