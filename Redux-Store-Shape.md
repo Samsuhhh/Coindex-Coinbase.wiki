@@ -1,4 +1,4 @@
-
+**_TENTATIVE_ 'Coindex-ss' (Coinbase clone) Store shape:**
 
 store = {
     session: {
