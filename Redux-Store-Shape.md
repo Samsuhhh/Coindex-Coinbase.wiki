@@ -1,5 +1,13 @@
+
+
 store = {
-    session: {}
+    session: {
+        user: {
+            userData,
+            wallets: [wallet.assetType?]: {walletData},
+            transactions: {transactionData}
+        }
+    },
 
     assets: {
         allAssets: {
@@ -34,10 +42,5 @@ store = {
             [assetId]: {assetData}
             cashValue
         }
-    },
-
-    user: {
-        wallets: [wallet.assetType?]: {walletData},
-        transactions: {transactionData}
     }
 }
