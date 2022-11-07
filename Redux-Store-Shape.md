@@ -6,32 +6,30 @@ store = {
     session: {
         user: {
             userData,
+            },
             wallets: {
                 [wallet.asset_type]: walletData, (note: each wallet will have their respective data)
-            },
-            card: {allCurrentUserCardData}
-        }, 
+                },
+            card: {allCurrentUserCardData},
+       
         transactions: {
             [transactionId]: {
                 transactionType: str(buy/sell),
-                amount: int(transactionAmount),
-                cashValue: int(cashValue),
+                amount: str(transactionAmount),
+                cashValue: str(cashValue),
                 assetType: str(assetName/symbol),
-                wallet: {involved wallet's data},
-                singleCard: { singleCardData (really only singleCard.last_four_digits)}
+                wallet_address: str(address),
             }
+          }, 
         },
     },
 
-    coins: {
-        allCoins: {
-            [coinId]: {
-                coinData
+    assets: {
+        allAssets: {
+            [assetType]: {
+                assetData
             }
         },
-        singleCoin: {
-            coinData(coinId, symbol, price, marketCap )
-        }
     }
 }
 ```
