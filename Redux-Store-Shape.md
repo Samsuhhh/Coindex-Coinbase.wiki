@@ -26,10 +26,11 @@ store = {
 
     assets: {
         allAssets: {
-            [assetType]: {
-                assetData
-            }
+            [assetType]: {assetData}
         },
+        singleAsset: {
+            [assetType]: {assetData}
+        }
     }
 }
 ```
