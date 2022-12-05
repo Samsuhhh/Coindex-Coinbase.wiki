@@ -14,7 +14,7 @@
 | Watchlist      | ❌     | ✅    | ✅     | ❌     |
 | Recent Activity| ❌     | ✅    | ✅     | ❌     |
 | Search         | ✅     | ✅    | ❌     | ❌     |
-| Crypto news    | ❌     | ✅    | ❌     | ❌     |
+| Convert Crypto | ❌     | ✅    | ❌     | ❌     |
 | Portfolios     | ✅     | ✅    | ✅     | ✅     |
 
 
@@ -34,8 +34,8 @@
 
 ## Wallets
 - Each crypto asset you own will have its own unique wallet address.
-  - ie: BTC will have a specific BTC wallet.
-- Your wallets/assets will be easily accessible on the dashboard.
+  - ie: BTC will have a specific BTC wallet/wallet address.
+- Your wallets/assets will be easily accessible on the assets page.
 
 ## Users
 - Some pages accessible without login (limited permissions).
@@ -46,7 +46,7 @@
 
 ## Dashboard
 - The 'home page' after a user logs in will be the dashboard.
-- Displays 'your balance' and other assets you own. 
+- Displays 'your balance'.
 - Watchlist will be in the dashboard as well (stretch).
 - Crypto news feed will be under dashboard (stretch).
 
